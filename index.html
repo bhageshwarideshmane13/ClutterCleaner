@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clutter Cleaner</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div id="loginPage" class="card">
+    <h2>Login to Clutter Cleaner</h2>
+    <input type="text" id="name" placeholder="Enter your name" />
+    <input type="email" id="email" placeholder="Enter your email" />
+    <button onclick="handleLogin()">Login</button>
+  </div>
+
+  <!-- Main App Page -->
+  <div id="mainApp" class="card hidden">
+    <h1>🧹 Clutter Cleaner</h1>
+    <h3 id="welcomeMessage"></h3>
+
+    <textarea id="inputText" placeholder="Paste or speak your text here..."></textarea>
+
+    <div class="button-group">
+      <button onclick="startListening()">🎤 Speak</button>
+      <button onclick="simplifyText()">🧹 Simplify</button>
+      <button onclick="showThankYou()">✅ Done</button>
+      <button onclick="handleLogout()">Logout</button>
+    </div>
+
+    <h3>Simplified Output:</h3>
+    <textarea id="outputText" readonly></textarea>
+  </div>
+
+  <!-- Thank You Message -->
+  <div id="thankYouPage" class="card hidden">
+    <h2>🙏 Thank you for using Clutter Cleaner!</h2>
+    <button onclick="goToMain()">Back</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
